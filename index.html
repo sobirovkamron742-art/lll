@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HD Education</title>
+    <link rel="stylesheet" href="style.css">
+    <link class="icon" rel="icon" href="./img/hdlogo.jpg" type="image/png">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="logo">
+            <img src="./img/hdlogo.jpg" alt="HD Logo">
+            <span>HD Education</span>
+        </div>
+
+        <nav class="nav">
+            <a href="#home">Asosiy</a>
+            <a href="#about">Biz haqimizda</a>
+            <a href="#courses">Kurslar</a>
+            <a href="#contact">Bog‘lanish</a>
+        </nav>
+
+        <a class="phone" href="tel:+998993134044">+998 99 313 40 44</a>
+    </header>
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+        <div class="hero-left">
+            <h1>Milliy sertifikat egasi bo‘moqchimisiz?</h1>
+            <p>Unda biz sizga HD Education kursini taqdim etamiz.</p>
+            <a href="#courses" class="btn-primary">Kurslar</a>
+        </div>
+
+        <div class="hero-right">
+            <img src="./img/figmaimage.jpg" alt="Hero Image">
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about">
+        <h2>Biz haqimizda</h2>
+
+        <p>
+            HD Education o‘quv markazida o‘quvchilarimiz uchun muntazam ravishda bilim sinovlari,
+            blok testlar va tanlovlar o‘tkaziladi. 
+            28-sentabr kuni o‘tkazilgan Olimpiadada g‘olib bo‘lgan o‘quvchilar 
+            qimmatbaho sovg‘alar va sertifikatlar bilan taqdirlandi.
+        </p>
+
+        <div class="about-imgs">
+            <img src="./img/sovga.jpg">
+            <img src="./img/tishblok.jpg">
+            <img src="./img/imtihonmuh.jpg">
+        </div>
+
+        <p>
+            Markazimizda testlar 2 bosqichda o‘tkaziladi. O‘quvchilarning bilim darajasi tahlil
+            qilinib, har bir o‘quvchiga individual yondashuv qo‘llanadi.
+        </p>
+    </section>
+
+    <!-- COURSES -->
+    <section id="courses" class="courses">
+        <h2>Kurslar</h2>
+
+        <div class="courses-grid">
+
+            <div class="course-card">
+                <span class="badge blue">BOLALAR UCHUN</span>
+                <h3>Ingliz tili (1–5-sinf)</h3>
+                <ul>
+                    <li>Speaking + Listening</li>
+                    <li>Multimedia darslar</li>
+                    <li>Har oy test</li>
+                    <li>Qiziqarli metodika</li>
+                </ul>
+            </div>
+
+            <div class="course-card">
+                <span class="badge purple">TO‘LIQ KURS</span>
+                <h3>Matematika (boshlang‘ich → yuqori)</h3>
+                <ul>
+                    <li>Arifmetika, Algebra, Geometriya</li>
+                    <li>Olimpiadaga tayyorlov</li>
+                    <li>Mantiqiy masalalar</li>
+                    <li>Individual yondashuv</li>
+                </ul>
+            </div>
+
+            <div class="course-card">
+                <span class="badge green">TAYYORLOV</span>
+                <h3>Milliy sertifikatga tayyorlov</h3>
+                <ul>
+                    <li>Asosiy grammatik baza</li>
+                    <li>Test strategiyalari</li>
+                    <li>Sinov testlari</li>
+                    <li>Individual tahlil</li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact">
+        <h2>Biz bilan bog‘lanish</h2>
+
+        <form id="contactForm">
+            <input id="name" type="text" placeholder="Ismingiz" required>
+            <input id="phone" type="text" placeholder="Telefon raqamingiz" required>
+            <textarea id="message" placeholder="Qo‘shimcha xabar"></textarea>
+            <button type="submit" class="btn-primary">Yuborish</button>
+        </form>
+
+        <p id="success" class="success">Arizangiz yuborildi!</p>
+    </section>
+
+</body>
+</html>
